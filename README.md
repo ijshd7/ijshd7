@@ -4,7 +4,8 @@
 </picture>
 
 [isaiahsherrill.com](https://isaiahsherrill.com)
-[LinkedIn](https://www.linkedin.com/in/isaiah-sherrill/).
+
+[LinkedIn](https://www.linkedin.com/in/isaiah-sherrill/)
 
 <!--
 Uncomment when you have something specific. A dated line beats a vague one,
